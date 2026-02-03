@@ -1,0 +1,2 @@
+<?php
+// Machine model placeholder

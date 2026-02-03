@@ -1,0 +1,2 @@
+<?php
+// Repair model placeholder

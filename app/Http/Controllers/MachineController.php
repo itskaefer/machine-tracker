@@ -1,0 +1,2 @@
+<?php
+// MachineController placeholder
